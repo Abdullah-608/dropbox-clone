@@ -1,0 +1,39 @@
+# Compiled binaries
+server
+server.exe
+client
+client.exe
+
+# Object files
+*.o
+*.obj
+
+# Build artifacts
+*.exe
+*.out
+*.app
+
+# Server data (user files)
+server_data/users/*/
+!server_data/users/.gitkeep
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS specific
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+

@@ -1,0 +1,4 @@
+# This file ensures the server_data directory is tracked by git
+# The directory will contain user files and should be empty initially
+
+

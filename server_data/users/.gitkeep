@@ -1,0 +1,4 @@
+# This directory contains per-user file storage
+# Subdirectories will be created automatically when users authenticate
+
+
